@@ -1,3 +1,10 @@
+import { Button } from "@/components/ui/button";
+
 export default function page() {
-  return <div>page</div>;
+  return (
+    <>
+      <h1>This is home page</h1>
+      <Button>Click me</Button>
+    </>
+  );
 }
