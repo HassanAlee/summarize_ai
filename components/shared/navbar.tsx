@@ -10,7 +10,7 @@ export default function Navbar() {
   const navItems = ["features", "pricing", "community"];
 
   return (
-    <nav className="max-w-7xl mx-auto px-4 py-4">
+    <nav className="w-full md:max-w-7xl mx-auto px-4 py-4">
       <div className="flex justify-between items-center">
         {/* Logo */}
         <div className="flex items-center gap-x-2">
