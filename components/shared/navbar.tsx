@@ -3,11 +3,10 @@
 import React, { useState } from "react";
 import { Zap, Menu, X } from "lucide-react";
 import { Button } from "../ui/button";
+import { navItems } from "@/static/nav-items";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
-
-  const navItems = ["features", "pricing", "community"];
 
   return (
     <nav className="w-full md:max-w-7xl mx-auto px-4 py-4">
@@ -23,8 +22,8 @@ export default function Navbar() {
         {/* Desktop Menu */}
         <ul className="hidden md:flex gap-x-10 items-center">
           {navItems.map((item) => (
-            <li className="capitalize cursor-pointer" key={item}>
-              {item}
+            <li className="capitalize cursor-pointer" key={item.title}>
+              <a href={item.href}>{item.title}</a>
             </li>
           ))}
         </ul>
@@ -46,8 +45,8 @@ export default function Navbar() {
       {open && (
         <div className="flex flex-col gap-6 mt-6 md:hidden">
           {navItems.map((item) => (
-            <p key={item} className="capitalize text-lg">
-              {item}
+            <p key={item.title} className="capitalize text-lg">
+              <a href={item.href}>{item.title}</a>
             </p>
           ))}
           <Button size="lg" className="rounded-full w-full">

@@ -2,7 +2,7 @@ import { featuresList } from "@/static/features-list";
 
 export default function Features() {
   return (
-    <section className="py-20 px-4 bg-gray-100">
+    <section className="py-20 px-4 bg-gray-100" id="features">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-8">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-2">
